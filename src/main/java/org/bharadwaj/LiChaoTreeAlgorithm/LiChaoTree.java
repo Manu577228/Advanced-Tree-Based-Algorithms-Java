@@ -1,4 +1,4 @@
-package org.bharadwaj.SegmentTreeBeatsAlgorithm.LiChaoTreeAlgorithm;
+package org.bharadwaj.LiChaoTreeAlgorithm;
 
 //Li Chao Tree is a segment-tree-like structure used to maintain
 //a dynamic set of linear functions and efficiently query

@@ -1,4 +1,4 @@
-package org.bharadwaj.SegmentTreeBeatsAlgorithm.LiChaoTreeAlgorithm;
+package org.bharadwaj.LiChaoTreeAlgorithm;
 
 import java.io.*;
 import java.util.*;
