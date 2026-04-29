@@ -13,7 +13,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=java"/>
   <img src="https://img.shields.io/badge/Level-Advanced-red?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Algorithms-9-blueviolet?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Algorithms-10-blueviolet?style=for-the-badge"/>
   <img src="https://img.shields.io/github/license/Manu577228/Advanced-Tree-Based-Algorithms-Java?style=for-the-badge"/>
 </p>
 
@@ -30,6 +30,7 @@ Advanced-Tree-Based-Algorithms-Java/
                 ├── BinaryTrieAlgorithm/
                 ├── ImplicitPersistentSegmentTree/
                 ├── KineticHeapAlgorithm/
+                ├── LiChaoTreeAlgorithm/
                 ├── PersistentBalancedBST/
                 ├── SegmentTreeBeatsAlgorithm/
                 ├── VanEmdeBoasTreeAlgorithm/
@@ -68,7 +69,16 @@ A priority queue that handles elements whose keys change continuously over time 
 
 ---
 
-### 4. 🌳 Persistent Balanced BST
+### 4. 📐 Li Chao Tree
+A segment tree over the x-axis that efficiently maintains a set of lines (or line segments) and answers minimum/maximum y-value queries at any given x. Each node lazily stores the "dominant" line for its interval, enabling fast insertion and point queries without evaluating every line.
+
+- **Time Complexity:** O(log N) per line insertion and per query
+- **Space Complexity:** O(N) nodes for N lines over a coordinate range
+- **Use Cases:** Convex hull trick (CHT) queries online, line minimum/maximum in dynamic programming optimizations (e.g., slope trick), geometry problems requiring envelope queries
+
+---
+
+### 5. 🌳 Persistent Balanced BST
 A fully persistent balanced binary search tree (based on AVL or treap principles) where every update returns a new version of the tree without destroying the old one. All previous states remain queryable.
 
 - **Time Complexity:** O(log N) per operation
@@ -77,7 +87,7 @@ A fully persistent balanced binary search tree (based on AVL or treap principles
 
 ---
 
-### 5. 🥊 Segment Tree Beats (Ji Driver Segmentation)
+### 6. 🥊 Segment Tree Beats (Ji Driver Segmentation)
 An advanced segment tree supporting "break if" and "tag if" operations — particularly powerful for the "Chtholly tree" style range updates like *set all elements > x to x* in O(N log² N) amortized.
 
 - **Time Complexity:** O(N log² N) amortized for range chmin/chmax
@@ -85,7 +95,7 @@ An advanced segment tree supporting "break if" and "tag if" operations — parti
 
 ---
 
-### 6. 🚀 Van Emde Boas Tree
+### 7. 🚀 Van Emde Boas Tree
 A tree-based data structure built on universe size U rather than number of elements N. Achieves O(log log U) for all operations — insert, delete, successor, predecessor.
 
 - **Time Complexity:** O(log log U) per operation
@@ -94,7 +104,7 @@ A tree-based data structure built on universe size U rather than number of eleme
 
 ---
 
-### 7. 🌊 Wavelet Matrix
+### 8. 🌊 Wavelet Matrix
 A compact, static data structure built on bitwise decomposition of values. Answers range frequency and range kth-smallest queries blazingly fast without sorting or offline tricks.
 
 - **Time Complexity:** O(log V) per query, where V = value range
@@ -103,7 +113,7 @@ A compact, static data structure built on bitwise decomposition of values. Answe
 
 ---
 
-### 8. ⚡ X-Fast Trie
+### 9. ⚡ X-Fast Trie
 A bitwise trie over all possible keys with hash tables at each level. Optimized for predecessor/successor queries using binary search over the trie levels.
 
 - **Time Complexity:** O(log W) for successor/predecessor, O(W) for insert/delete
@@ -112,7 +122,7 @@ A bitwise trie over all possible keys with hash tables at each level. Optimized 
 
 ---
 
-### 9. 🏎️ Y-Fast Trie
+### 10. 🏎️ Y-Fast Trie
 An improvement over X-Fast Trie using a combination of an X-Fast Trie for representative keys and balanced BSTs (treaps) for local clusters. Achieves O(log log U) operations with O(N) space.
 
 - **Time Complexity:** O(log log U) expected per operation
@@ -154,6 +164,7 @@ java -cp out org.bharadwaj.Main
 | Binary Trie | O(W) | O(W) | O(N·W) | XOR queries |
 | Implicit Persistent Seg Tree | O(log N) | O(log N) | O(N log N) | Versioned range queries |
 | Kinetic Heap | O(log²N) amortized | O(log N) | O(N) | Time-varying priorities |
+| Li Chao Tree | O(log N) | O(log N) | O(N) | Line minimum/maximum (CHT) |
 | Persistent Balanced BST | O(log N) | O(log N) | O(N log N) | Rollback / history |
 | Segment Tree Beats | O(log²N) amortized | O(log N) | O(N) | Range chmin/chmax + sum |
 | Van Emde Boas Tree | O(log log U) | O(log log U) | O(U) | Dense integer universes |
