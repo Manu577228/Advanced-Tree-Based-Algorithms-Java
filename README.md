@@ -2,7 +2,7 @@
   <img src="https://avatars.githubusercontent.com/u/102406248?v=4" width="120" height="120" style="border-radius: 50%;" alt="Manu577228"/>
 </p>
 
-<h1 align="center">🌲 Advanced Tree-Based Algorithms — Java</h1>
+<h1 align="center">🌲 Advanced Tree-Based Algorithms — Java !</h1>
 
 <p align="center">
   A curated collection of advanced, competition-grade tree data structures implemented from scratch in Java.
